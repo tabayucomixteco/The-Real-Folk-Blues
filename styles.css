@@ -1,0 +1,11 @@
+h1 {color: blueviolet;}
+p {color: blue;
+text-align: justify;}
+ol {color: aliceblue; font-size: larger;
+font-weight: bolder;
+text-align: justify;}
+li {color: aliceblue;}
+body {background-image: url(Image/TRFB\ Background.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;}
